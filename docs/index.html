@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KrampageX: giant monsters, real cities, one enormous bill</title>
+<meta name="description" content="KrampageX is a giant monster destruction game in early development. Watch the first footage and follow the progress.">
+<meta property="og:title" content="KrampageX">
+<meta property="og:description" content="Giant monsters, real cities, one enormous bill. Early development.">
+<meta property="og:image" content="media/roar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Saira+Extra+Condensed:wght@500;600;900&display=swap" rel="stylesheet">
+<style>
+:root{--form:#d9e4e2;--ink:#17284a;--rule:#8fa3b0;--blood:#b3122a;--carbon:#efc4cd;--typed:#22252b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--form);color:var(--ink);font:500 1.3rem/1.4 "Saira Extra Condensed","Arial Narrow",sans-serif}
+a{color:inherit;text-underline-offset:.18em}
+a:focus-visible,video:focus-visible{outline:4px solid var(--blood);outline-offset:3px}
+img,video{display:block;width:100%;height:auto}
+.typed{font-family:"Courier Prime","Courier New",monospace;font-size:1.02rem;line-height:1.55;color:var(--typed)}
+.hero{position:relative;background:#141c2b}
+.hero video{height:min(86vh,56.25vw);min-height:420px;object-fit:cover}
+.hero h1{position:absolute;left:clamp(1rem,4vw,4rem);bottom:-.01em;margin:0;pointer-events:none;font-weight:900;font-size:clamp(5.2rem,21vw,19rem);line-height:.8;letter-spacing:-.025em;color:var(--form)}
+main{max-width:1180px;margin:0 auto;padding:clamp(3rem,7vw,6rem) clamp(1rem,4vw,3rem) 4rem}
+h2{margin:0;font-weight:900;font-size:clamp(2.6rem,6vw,4.6rem);line-height:.92;letter-spacing:-.01em}
+.intro{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(1.5rem,5vw,5rem);align-items:end}
+.intro p{margin:0;max-width:34em}
+.file{margin-top:clamp(3rem,7vw,6rem);display:grid;grid-template-columns:1.1fr 1fr;border:3px solid var(--ink);background:#e6eeec}
+.file figure{margin:0;border-right:3px solid var(--ink)}
+.file figure img{height:100%;object-fit:cover}
+.file>div{padding:clamp(1.2rem,3vw,2.4rem);position:relative}
+dl{margin:1.2rem 0 0}
+dl div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;border-top:1px solid var(--rule);padding:.5rem 0}
+dt{font-weight:600}
+dd{margin:0}
+.stamp{display:inline-block;margin-top:1.4rem;padding:.12em .4em;border:5px solid var(--blood);color:var(--blood);font-weight:900;font-size:2.5rem;line-height:1;transform:rotate(-5deg);mix-blend-mode:multiply}
+section{margin-top:clamp(3.5rem,8vw,7rem)}
+section>p{max-width:42em;margin:.8rem 0 0}
+.wide{margin-top:1.6rem;border:3px solid var(--ink)}
+.row{display:grid;grid-template-columns:repeat(6,1fr);margin-top:1.6rem;border:3px solid var(--ink)}
+.row figure{margin:0;border-right:1px solid var(--rule);background:#e2e3e3}
+.row figure:last-child{border:0}
+.row img{aspect-ratio:4/5;object-fit:cover}
+figcaption{padding:.35rem .6rem .5rem;font-size:1.1rem}
+table{width:100%;border-collapse:collapse;margin-top:1.6rem;border:3px solid var(--ink);background:var(--carbon)}
+th,td{text-align:left;vertical-align:top;padding:.6rem .9rem;border-bottom:1px solid #b98e99}
+th{font-weight:600}
+td:last-child{white-space:nowrap;font-weight:700}
+.done{color:#155340}.doing{color:var(--blood)}
+footer{max-width:1180px;margin:0 auto;padding:1.4rem clamp(1rem,4vw,3rem) 3rem;border-top:3px solid var(--ink)}
+footer p{margin:0;max-width:46em}
+@media(max-width:820px){.intro,.file{grid-template-columns:1fr}.file figure{border-right:0;border-bottom:3px solid var(--ink)}.row{grid-template-columns:repeat(2,1fr)}.row figure{border-bottom:1px solid var(--rule)}.hero video{height:62vh}td:last-child{white-space:normal}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <video src="media/kurogane_rampage.mp4" poster="media/roar.jpg" autoplay muted loop playsinline controls aria-label="Kurogane walks up a rainy avenue at night, roars, claws the air and smashes the ground"></video>
+  <h1>KrampageX</h1>
+</header>
+<main>
+  <div class="intro">
+    <h2>You are the monster. The city pays for it.</h2>
+    <p>Climb, smash, throw and eat your way through cities from around the world while the army does its best. The bigger the repair bill, the better your score. It looks like a disaster movie and behaves like a very bad idea.</p>
+  </div>
+
+  <article class="file">
+    <figure><img src="media/roar.jpg" alt="Kurogane roaring, molten metal glowing between its armor plates"></figure>
+    <div>
+      <h2>Kurogane</h2>
+      <dl class="typed">
+        <div><dt>Height</dt><dd>60 metres, hunched</dd></div>
+        <div><dt>Hide</dt><dd>Black, cracked, plated in rusted iron</dd></div>
+        <div><dt>Temper</dt><dd>Metal heats up with rage, from dull red to white</dd></div>
+        <div><dt>Last seen</dt><dd>Walking up the middle of the avenue</dd></div>
+      </dl>
+      <span class="stamp">Not insurable</span>
+    </div>
+  </article>
+
+  <section>
+    <h2>The body behind the footage</h2>
+    <p>Kurogane is a full 3D model with 45 bones, including a jaw, claws and a tail that swings with its own weight.</p>
+    <img class="wide" src="media/model_sheet.jpg" alt="The Kurogane 3D model seen from four sides" loading="lazy">
+  </section>
+
+  <section>
+    <h2>Next in line to be flattened</h2>
+    <p>These are the design references for the first buildings. Each one is being turned into a 3D model made to be broken.</p>
+    <div class="row">
+      <figure><img src="media/tower_brick.jpg" alt="Brick apartment tower with fire escapes" loading="lazy"><figcaption>Brick tower</figcaption></figure>
+      <figure><img src="media/corner_shop.jpg" alt="Paris corner building with a red awning" loading="lazy"><figcaption>Paris corner</figcaption></figure>
+      <figure><img src="media/tower_tokyo.jpg" alt="Narrow Tokyo building" loading="lazy"><figcaption>Tokyo sliver</figcaption></figure>
+      <figure><img src="media/tower_concrete.jpg" alt="Concrete apartment block" loading="lazy"><figcaption>Concrete block</figcaption></figure>
+      <figure><img src="media/tower_glass.jpg" alt="Blue glass office tower" loading="lazy"><figcaption>Glass tower</figcaption></figure>
+      <figure><img src="media/tower_artdeco.jpg" alt="Art deco skyscraper with a spire" loading="lazy"><figcaption>Art deco spire</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Damage report, 27 December 2026</h2>
+    <p>KrampageX is at the very start of development. The footage above is a pre-rendered animation test, not gameplay, and there is nothing to download yet.</p>
+    <table class="typed">
+      <tr><th scope="row">Kurogane: design, 3D model, skeleton</th><td class="done">Done</td></tr>
+      <tr><th scope="row">First animations: walk, roar, claws, ground smash</th><td class="done">Done</td></tr>
+      <tr><th scope="row">Buildings, vehicles and passers-by in 3D</th><td class="doing">In progress</td></tr>
+      <tr><th scope="row">Collapsing buildings, blood and gibs</th><td class="doing">In progress</td></tr>
+      <tr><th scope="row">Playable street in Unreal Engine</th><td>Planned</td></tr>
+      <tr><th scope="row">More monsters, more cities, the army</th><td>Planned</td></tr>
+    </table>
+  </section>
+</main>
+<footer>
+  <p>KrampageX is meant for adults: expect cartoonishly excessive violence. Characters, places and events are fictional. Images and models are made with the help of generative AI. This repository holds the project page only, not the source code.</p>
+</footer>
+</body>
+</html>
