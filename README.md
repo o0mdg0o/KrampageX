@@ -27,7 +27,7 @@ Unzip everything, then start `KrampageX.exe`. The program is not signed, so Wind
 
 [![Kurogane in the avenue de l'Opéra: click for the gameplay video](docs/media/gameplay_poster.jpg)](docs/media/kurogane_gameplay.mp4)
 
-**[Gameplay video](docs/media/kurogane_gameplay.mp4)**, 55 seconds, recorded in the early test build. The game played itself, and the sound was mixed afterwards from the game's own effects.
+**[Gameplay video](docs/media/kurogane_gameplay.mp4)**, 56 seconds, recorded in the early test build. The game played itself, and the sound was mixed afterwards from the game's own effects.
 
 ## In-game screenshots
 
