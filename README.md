@@ -4,7 +4,7 @@
 
 KrampageX is a giant monster destruction game: smash, burn and eat your way through real cities while the army does its best. First monster: Kurogane. First city: Paris.
 
-![Kurogane roaring above the avenue de l'Opéra](docs/media/kurogane_opera.jpg)
+![In-game screenshot: Kurogane roaring above the avenue de l'Opéra](docs/media/ingame_roar.jpg)
 
 ## Download
 
@@ -23,6 +23,16 @@ Unzip everything, then start `KrampageX.exe`. The program is not signed, so Wind
 | Graphics quality / frame rate | F1 to F4 / F9 |
 | Quit | Esc |
 
+## In-game screenshots
+
+Captured from the early test build, at 1920 x 1080 on a GeForce RTX 3090.
+
+![Kurogane on the place de l'Opéra](docs/media/ingame_opera.jpg)
+
+| The plasma beam | Boulevard des Capucines |
+| --- | --- |
+| ![The plasma beam hitting the opera house](docs/media/ingame_beam.jpg) | ![Kurogane above the boulevard des Capucines](docs/media/ingame_boulevard.jpg) |
+
 ## Paris
 
 The opera district is laid out from open map data: real streets, footprints and heights, and every street tree where the city planted it. All of it can be broken.
@@ -39,7 +49,7 @@ The opera district is laid out from open map data: real streets, footprints and 
 
 ![Nine Parisians and a soldier](docs/media/parisians.jpg)
 
-The pictures above are renders made with the game's own models, not in-game screenshots.
+The pictures in the Paris and Kurogane sections are renders made with the game's own models, not in-game screenshots.
 
 Films, pre-rendered and not gameplay: [first footage](docs/media/kurogane_rampage.mp4), [the first building comes down](docs/media/kurogane_carnage.mp4) (graphic content: blood, gore and dead bodies).
 
