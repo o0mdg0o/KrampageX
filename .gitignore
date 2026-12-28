@@ -1,0 +1,8 @@
+# The game is hosted elsewhere: no builds in this repository
+*.zip
+*.exe
+*.pdb
+*.pak
+*.ucas
+*.utoc
+*.7z

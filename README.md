@@ -2,35 +2,63 @@
 
 **You are the monster. The city pays for it.**
 
-KrampageX is a giant monster destruction game: climb, smash, throw and eat your way through cities from around the world while the army does its best.
+KrampageX is a giant monster destruction game: smash, burn and eat your way through real cities while the army does its best. First monster: Kurogane. First city: Paris.
 
-[Visit the project page](https://o0mdg0o.github.io/KrampageX/)
+![Kurogane roaring above the avenue de l'Opéra](docs/media/kurogane_opera.jpg)
 
-![Kurogane roaring in the rain](docs/media/roar.jpg)
+## Download
 
-[Watch the first footage](docs/media/kurogane_rampage.mp4) (pre-rendered animation test, not gameplay)
+**[KrampageX.zip](https://krampagex.n3xt3k.net/KrampageX.zip)** (556 MB, Windows 64-bit, early test build)
 
-![Kurogane driving a claw into an apartment building](docs/media/impact.jpg)
+Unzip everything, then start `KrampageX.exe`. The program is not signed, so Windows may show a warning. The link always gives the latest build.
 
-[Watch the first building come down](docs/media/kurogane_carnage.mp4) (pre-rendered, not gameplay; graphic content: blood, gore and dead bodies)
+| Action | Key |
+| --- | --- |
+| Move | ZQSD or WASD |
+| Charge through a building | Shift |
+| Claw / smash | Left click / right click |
+| Eat / roar | E / R |
+| Plasma beam, when the gauge is full | F |
+| Zoom | Mouse wheel |
+| Graphics quality / frame rate | F1 to F4 / F9 |
+| Quit | Esc |
+
+## Paris
+
+The opera district is laid out from open map data: real streets, footprints and heights, and every street tree where the city planted it. All of it can be broken.
+
+![Place de l'Opéra](docs/media/paris_opera.jpg)
+
+| The Madeleine and its flower market | Saint-Roch |
+| --- | --- |
+| ![The Madeleine from above](docs/media/paris_madeleine.jpg) | ![The front of Saint-Roch](docs/media/paris_saint_roch.jpg) |
+
+## Kurogane
+
+![Kurogane eating, then dying](docs/media/kurogane_moves.jpg)
+
+![Nine Parisians and a soldier](docs/media/parisians.jpg)
+
+The pictures above are renders made with the game's own models, not in-game screenshots.
+
+Films, pre-rendered and not gameplay: [first footage](docs/media/kurogane_rampage.mp4), [the first building comes down](docs/media/kurogane_carnage.mp4) (graphic content: blood, gore and dead bodies).
 
 ## Progress
 
 | Item | Status |
 | --- | --- |
-| Kurogane: design, 3D model, skeleton | Done |
-| First animations: walk, roar, claws, ground smash | Done |
-| Buildings, vehicles and passers-by in 3D | First set done |
-| Collapsing building, blood and gibs, in film | Done |
-| Playable street in Unreal Engine | Up next |
-| More monsters, more cities, the army | Planned |
-
-![The Kurogane model from four sides](docs/media/model_sheet.jpg)
+| Kurogane: model, animations, eating, plasma beam | In the test build |
+| Paris, opera district, fully destructible | In the test build |
+| Infantry, tanks, helicopters, wildlife | In the test build |
+| Balance and performance | In progress |
+| More monsters, more cities | Planned |
 
 ## About this repository
 
-It holds the project page and media only. The source code and game assets are not published. There is nothing to download or play yet.
+It holds the project page and media only. The source code and game assets are not published, and the game itself is hosted at the link above.
 
 KrampageX is meant for adults and contains graphic, fictional violence. Images and models are made with the help of generative AI.
+
+Buildings and streets of Paris: IGN BD TOPO, Licence Ouverte 2.0. Street trees: Ville de Paris, [ODbL](https://opendatacommons.org/licenses/odbl/). Made with Unreal Engine.
 
 All rights reserved.
