@@ -23,6 +23,12 @@ Unzip everything, then start `KrampageX.exe`. The program is not signed, so Wind
 | Graphics quality / frame rate | F1 to F4 / F9 |
 | Quit | Esc |
 
+## Gameplay
+
+[![Kurogane in the avenue de l'Opéra: click for the gameplay video](docs/media/gameplay_poster.jpg)](docs/media/kurogane_gameplay.mp4)
+
+**[Gameplay video](docs/media/kurogane_gameplay.mp4)**, 55 seconds, recorded in the early test build. The game played itself, and the sound was mixed afterwards from the game's own effects.
+
 ## In-game screenshots
 
 Captured from the early test build, at 1920 x 1080 on a GeForce RTX 3090.
